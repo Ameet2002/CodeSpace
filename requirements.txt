@@ -1,0 +1,14 @@
+flask
+flask-sqlalchemy
+flask-cors
+flask-mail
+python-dotenv
+celery
+redis
+marshmallow
+flask-swagger
+requests
+pytest
+pytest-cov
+face-recognition
+opencv-python
