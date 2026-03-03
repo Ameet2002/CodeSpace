@@ -1,4 +1,4 @@
-# Arcolab Attendance Management System
+# Attendance Management System
 
 A comprehensive **production-grade attendance management system** with face recognition, real-time analytics, reporting, and notification capabilities. Built with Flask, SQLAlchemy, and integrated with optional email/SMS alerts.
 
@@ -340,6 +340,7 @@ To extend the system:
 See LICENSE file for details.
 
 ## 📞 Support
+ameet2002.github.com
 
 For issues or questions, please refer to the documentation or contact the development team.
 
@@ -370,4 +371,4 @@ For issues or questions, please refer to the documentation or contact the develo
    - add logging, error tracking, and deploy behind a WSGI server such as Gunicorn
    - containerize the application with Docker and set up CI/CD pipelines
 
-Happy building your Arcolab attendance system! 🏢
+Happy building your Attendance system! 🏢
